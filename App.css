@@ -1,0 +1,20 @@
+/* Lab Stats App - Custom Styles */
+#root {
+  margin: 0 auto;
+  min-height: 100vh;
+}
+
+/* Print styles for reports */
+@media print {
+  body {
+    background: white !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+}
